@@ -75,13 +75,13 @@ h3 {
 
 /* default colour of all links */
 a {
-  color: #ff5e00;
+  color: #a94dff;
   font-size: 20px;
 }
 
 /* Pseudo-classes for <a> */
 a:visited {
-  color: #a13b00;
+  color: #5b03ad;
   text-decoration: none;
   /* changes colour if ever visited before */
  }
@@ -106,7 +106,7 @@ a:focus {
 /* btn styling */
 button,
 .button {
-  background-color: #ff5c00;
+  background-color: #a94dff;
   color: #fff;
   font-size: 18px;
   font-weight: bold;
@@ -142,7 +142,7 @@ button__secondary:focus,
 .button__secondary:focus {
   cursor: pointer;
   color: rgb(255, 255, 255);
-  background-color: #ff5c00;
+  background-color: #a94dff;
 }
 
 .text-layout {
@@ -225,7 +225,7 @@ button__secondary:focus,
 .menu-icon .bar {
   width: 25px;
   height: 3px;
-  background-color: #ff5c00;
+  background-color: #a94dff;
   margin: 4px 0;
   transition: 0.4s;
 }
@@ -264,7 +264,7 @@ button__secondary:focus,
 
 /************************** Animation nav bar ******/
 div.container a {
-  color: #ff5c00;
+  color: #a94dff;
   text-decoration: none;
   margin: 0 10px;
   padding: 10px;
@@ -595,7 +595,7 @@ width: 277px;
 .project-links {
   display: inline-block;
   text-decoration: none;
-  color: rgb(255, 106, 0);
+  color: rgb(183, 0, 255);
   padding: 10px;
   margin: 0 5px; /* Adds space between the links */
 }
